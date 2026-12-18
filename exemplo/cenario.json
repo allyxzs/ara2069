@@ -1,0 +1,11 @@
+{
+  "scenario": "AGI Scenarios Notebook — fictional demo (2026-12-18)",
+  "values": {
+    "capability": 4,
+    "compute": 4,
+    "data": 3,
+    "deployment": 4,
+    "governance": 2,
+    "uncertainty": 5
+  }
+}
